@@ -84,6 +84,7 @@ body {
         "migas"
         "contenido"
         "pie";
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto auto 1fr auto;
     margin: 0;
 }
@@ -130,6 +131,25 @@ main {
     grid-area: contenido;
     padding: 1em
 }
+
+
+/*Especificidad: 002*/
+main img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*Especificidad: 002*/
+main audio {
+    width: 100%;
+    max-width: 640px;
+}
+
+/*Especificidad: 002*/
+main a {
+    overflow-wrap: anywhere;
+}
+
 
 /*Especificidad: 001*/
 footer {
