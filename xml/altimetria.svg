@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="white" />
+<line x1="80.00" y1="550.00" x2="920.00" y2="550.00" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="554.00" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">0</text>
+<line x1="80.00" y1="527.69" x2="920.00" y2="527.69" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="531.69" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">200</text>
+<line x1="80.00" y1="505.38" x2="920.00" y2="505.38" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="509.38" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">400</text>
+<line x1="80.00" y1="483.08" x2="920.00" y2="483.08" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="487.08" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">600</text>
+<line x1="80.00" y1="460.77" x2="920.00" y2="460.77" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="464.77" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">800</text>
+<line x1="80.00" y1="438.46" x2="920.00" y2="438.46" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="442.46" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">1000</text>
+<line x1="80.00" y1="416.15" x2="920.00" y2="416.15" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="420.15" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">1200</text>
+<line x1="80.00" y1="393.85" x2="920.00" y2="393.85" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="397.85" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">1400</text>
+<line x1="80.00" y1="371.54" x2="920.00" y2="371.54" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="375.54" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">1600</text>
+<line x1="80.00" y1="349.23" x2="920.00" y2="349.23" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="353.23" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">1800</text>
+<line x1="80.00" y1="326.92" x2="920.00" y2="326.92" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="330.92" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">2000</text>
+<line x1="80.00" y1="304.62" x2="920.00" y2="304.62" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="308.62" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">2200</text>
+<line x1="80.00" y1="282.31" x2="920.00" y2="282.31" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="286.31" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">2400</text>
+<line x1="80.00" y1="260.00" x2="920.00" y2="260.00" stroke="#ddd" stroke-width="1" stroke-dasharray="4,3" />
+<text x="74.00" y="264.00" font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#222">2600</text>
+<polyline points="80.00,550.00 80.00,435.67 86.41,414.48 93.63,414.48 136.11,379.35 185.80,361.50 232.29,345.88 281.18,281.30 319.66,316.77 344.50,345.88 408.63,358.49 456.72,379.35 484.77,401.10 555.31,348.90 568.93,411.69 628.24,407.90 710.80,328.15 721.22,361.50 761.30,379.35 817.40,401.10 833.44,414.48 849.47,416.15 881.53,399.76 897.56,427.31 920.00,435.67 920.00,550.00 80.00,550.00" fill="#d9391f" stroke="#8c1d0c" stroke-width="1.5" stroke-linejoin="round" />
+<line x1="80.00" y1="550.00" x2="920.00" y2="550.00" stroke="#333" stroke-width="1.5" />
+<text x="80.00" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">0</text>
+<text x="920.00" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">104.8 km</text>
+<line x1="80.00" y1="550.00" x2="80.00" y2="556.00" stroke="#333" stroke-width="1" />
+<line x1="920.00" y1="550.00" x2="920.00" y2="556.00" stroke="#333" stroke-width="1" />
+<line x1="93.63" y1="252.00" x2="93.63" y2="414.48" stroke="#333" stroke-width="1" />
+<text x="97.63" y="248.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 97.63 248.00)">Encamp / 1.215 m</text>
+<line x1="93.63" y1="550.00" x2="93.63" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="93.63" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">1.7</text>
+<line x1="185.80" y1="252.00" x2="185.80" y2="361.50" stroke="#333" stroke-width="1" />
+<text x="189.80" y="248.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 189.80 248.00)">El Tarter / 1.690 m</text>
+<line x1="185.80" y1="550.00" x2="185.80" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="185.80" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">13.2</text>
+<line x1="281.18" y1="252.00" x2="281.18" y2="281.30" stroke="#333" stroke-width="1" />
+<text x="285.18" y="210.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 285.18 210.00)">Port de Envalira / 2.409 m</text>
+<rect x="268.18" y="222.00" width="26" height="30" rx="6" fill="#b565c7" />
+<text x="281.18" y="243.00" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<line x1="281.18" y1="550.00" x2="281.18" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="281.18" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">25.1</text>
+<line x1="319.66" y1="252.00" x2="319.66" y2="316.77" stroke="#333" stroke-width="1" />
+<text x="323.66" y="248.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 323.66 248.00)">Pas de la Casa / 2.091 m</text>
+<line x1="319.66" y1="550.00" x2="319.66" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="319.66" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">29.9</text>
+<line x1="408.63" y1="252.00" x2="408.63" y2="358.49" stroke="#333" stroke-width="1" />
+<text x="412.63" y="248.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 412.63 248.00)">El Tarter / 1.717 m</text>
+<line x1="408.63" y1="550.00" x2="408.63" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="408.63" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">41</text>
+<line x1="484.77" y1="252.00" x2="484.77" y2="401.10" stroke="#333" stroke-width="1" />
+<text x="488.77" y="248.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 488.77 248.00)">Encamp / 1.335 m</text>
+<line x1="484.77" y1="550.00" x2="484.77" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="484.77" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">50.5</text>
+<line x1="555.31" y1="252.00" x2="555.31" y2="348.90" stroke="#333" stroke-width="1" />
+<text x="559.31" y="210.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 559.31 210.00)">Collada de Beixails / 1.803 m</text>
+<rect x="542.31" y="222.00" width="26" height="30" rx="6" fill="#b565c7" />
+<text x="555.31" y="243.00" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<line x1="555.31" y1="550.00" x2="555.31" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="555.31" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">59.3</text>
+<line x1="628.24" y1="252.00" x2="628.24" y2="407.90" stroke="#333" stroke-width="1" />
+<text x="632.24" y="210.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 632.24 210.00)">Ordino / 1.274 m</text>
+<rect x="615.24" y="222.00" width="26" height="30" rx="6" fill="#dfe34a" />
+<text x="628.24" y="243.00" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#333" font-weight="bold">SP</text>
+<line x1="628.24" y1="550.00" x2="628.24" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="628.24" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">68.4</text>
+<line x1="710.80" y1="252.00" x2="710.80" y2="328.15" stroke="#333" stroke-width="1" />
+<text x="714.80" y="210.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 714.80 210.00)">Coll d'Ordino / 1.989 m</text>
+<rect x="697.80" y="222.00" width="26" height="30" rx="6" fill="#b565c7" />
+<text x="710.80" y="243.00" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="white" font-weight="bold">1</text>
+<line x1="710.80" y1="550.00" x2="710.80" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="710.80" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">78.7</text>
+<line x1="817.40" y1="252.00" x2="817.40" y2="401.10" stroke="#333" stroke-width="1" />
+<text x="821.40" y="248.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 821.40 248.00)">Encamp / 1.335 m</text>
+<line x1="817.40" y1="550.00" x2="817.40" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="817.40" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">92</text>
+<line x1="881.53" y1="252.00" x2="881.53" y2="399.76" stroke="#333" stroke-width="1" />
+<text x="885.53" y="210.00" font-family="Arial, sans-serif" font-size="13" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 885.53 210.00)">Alto de la Comella / 1.347 m</text>
+<rect x="868.53" y="222.00" width="26" height="30" rx="6" fill="#b565c7" />
+<text x="881.53" y="243.00" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="white" font-weight="bold">3</text>
+<line x1="881.53" y1="550.00" x2="881.53" y2="556.00" stroke="#333" stroke-width="1" />
+<text x="881.53" y="570.00" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#222">100</text>
+<line x1="80.00" y1="252.00" x2="80.00" y2="435.67" stroke="#333" stroke-width="1" />
+<line x1="920.00" y1="252.00" x2="920.00" y2="435.67" stroke="#333" stroke-width="1" />
+<rect x="67.00" y="222.00" width="26" height="30" rx="6" fill="#3bb0d8" />
+<text x="80.00" y="243.00" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="white" font-weight="bold">S</text>
+<rect x="907.00" y="222.00" width="26" height="30" rx="6" fill="#e8372c" />
+<text x="920.00" y="243.00" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="white" font-weight="bold">M</text>
+<text x="28.00" y="542.00" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 28.00 542.00)">ANDORRA LA VELLA / 1.025 m</text>
+<text x="978.00" y="542.00" font-family="Arial, sans-serif" font-size="15" text-anchor="start" fill="#222" font-weight="bold" transform="rotate(-90 978.00 542.00)">ANDORRA LA VELLA / 1.025 m</text>
+<text x="500.00" y="605.00" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Desnivel positivo: 2.953 m</text>
+</svg>

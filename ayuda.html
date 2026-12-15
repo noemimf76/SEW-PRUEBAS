@@ -1,0 +1,168 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Noemí Menéndez Fernández" />
+    <meta name="description" content="Documento ayuda del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon_vuelta.ico"/>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+     
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html" title="Página principal de La Vuelta 2026">La vuelta 2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre los ciclistas participantes">Ciclista</a>
+            <a href="equipo.html" title="Detalles de los equipos de la competición">Equipo</a>
+            <a href="etapa.html" title="Recorridos, perfiles y detalles de cada etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión del tiempo para las etapas">Meteorología</a>
+            <a href="clasificaciones.php" title="Tiempos, líderes y clasificaciones generales">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos y porras relacionados con la carrera">Juegos</a>
+            <a href="ayuda.html" title="Preguntas frecuentes y soporte técnico" aria-current="page">Ayuda</a>
+
+        </nav>
+    </header>
+
+    <!--Herramientas-->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16"/>
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…"/>
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16"/> 
+            Admin
+        </a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a></li>
+            <li>>></li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+    <main>
+
+        <h2>Ayuda</h2>
+        <section>
+            <h3>Inicio</h3>
+            <p>Página de inicio que muestra diversas fotografías de ciclismo que se van cambiando a los
+                pocos segundos. Además, también muestra noticias de la vuelta 2026.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+            <p> Esta página muestra la ficha del ciclista Chris Hamilton, del equipo Team Picnic PostNL. 
+                En la parte superior encontrarás el menú de navegación, que te permite ir al resto de secciones 
+                de La Vuelta 2026 (inicio, equipo, etapa, meteorología, clasificaciones, juegos y ayuda). 
+                La ficha se divide en cuatro bloques: los datos personales (nombre, fecha y país de nacimiento, 
+                equipo y dorsal) junto a su fotografía, que se adapta al tamaño de tu pantalla; la lista de equipos
+                en los que ha competido, ordenados del más reciente al más antiguo; una tabla con sus resultados de
+                la temporada 2025 (carreras disputadas, victorias, clasificación general, podios y maillots); y un
+                apartado multimedia con un enlace a la página oficial del equipo, un vídeo de presentación y un 
+                audio, que puedes reproducir con los controles de cada uno. Si tu navegador no puede reproducir
+                el vídeo o el audio, verás un mensaje indicándolo.</p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+            <p> Esta página presenta al equipo Team Picnic PostNL y su alineación de corredores en La Vuelta 2026.
+                Muestra información sobre el equipo como su código UCI, su categoría, el nombre de su gerente/director y,
+                además, incluye un enlace al apartado de La Vuelta con la información de dicho equipo.
+                En la parte superior encontrarás el menú de navegación, que te lleva al resto de secciones del 
+                sitio (inicio, ciclista, etapa, meteorología, clasificaciones, juegos y ayuda). Bajo el nombre 
+                del equipo se muestra la alineación de ocho corredores, cada uno en su propia tarjeta con un 
+                icono, su nombre y apellidos, su dorsal, su fecha de nacimiento y su nacionalidad. Para ver la 
+                ficha completa de un ciclista concreto, como sus datos personales, equipos anteriores y resultados,
+                ve a la sección Ciclista desde el menú.</p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+            <p> Esta página muestra la información de la etapa 4 de La Vuelta 2026, que sale y llega en
+                Andorra la Vella. Para verla debes pulsar el botón de selección de archivo y elegir el archivo
+                XML de la etapa (etapaEsquema.xml); una vez cargado, el selector desaparece y el encabezado
+                pasa a indicar el número de la etapa, las localidades de salida y llegada y la fecha en que se
+                disputa. A continuación encontrarás el apartado Datos, con una lista de la longitud, el desnivel,
+                las coordenadas de salida y de meta y el tiempo del ganador, junto con una lista de referencias
+                cuyos enlaces se abren en una pestaña nueva. Después se muestran las clasificaciones tras la
+                etapa (etapa, general y general por equipos), cada una como una lista ordenada con el nombre del
+                corredor o del equipo y su diferencia con el primero. El apartado Multimedia reúne las fotografías,
+                los vídeos y los audios de la etapa, que puedes reproducir con sus controles. Por último, verás
+                el gráfico de altimetría, con el perfil de la etapa, y un mapa dinámico que dibuja el recorrido
+                como una línea roja y marca con un pin el punto de salida; puedes moverte por él arrastrándolo y
+                acercarte o alejarte con la rueda del ratón o con los botones de zoom. El mapa necesita conexión
+                a internet y se adapta al ancho de tu pantalla.
+            </p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+            <p>Se muestra información sobre la ciudad de salida de la etapa 4 de La Vuelta 2026. Se muestra su nombre, su país,
+                su gentilicio, su población y sus coordenadas centrales.
+                Además también se muestra informácion actualizada sobre las condiciones meteorológicas del día actual. Indica
+                la temperatura, humedad, sensación térmica, presión atmosférica, velocidad del viento, dirección del viento, salida 
+                del sol y puesta del mismo.
+            </p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>La página de Clasificaciones muestra los resultados oficiales de La Vuelta 2026
+                hasta la última etapa cargada. En el encabezado aparece el número de la etapa
+                con su recorrido y su fecha, y debajo se presentan tres tablas: la clasificación
+                de la etapa, con el orden de llegada y el tiempo de cada corredor; la
+                clasificación general individual, que suma los tiempos de todas las etapas
+                disputadas (restando las bonificaciones, sumando las penalizaciones y sin
+                incluir a quienes han abandonado); y la clasificación general por equipos, en
+                la que solo cuentan los tres mejores tiempos de cada equipo en cada etapa. Los
+                tiempos se muestran en formato horas:minutos:segundos y, si todavía no hay
+                datos cargados o se produce algún problema al obtenerlos, la propia página te
+                lo indicará con un aviso.
+            </p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+            <p> Esta página contiene un cuestionario para comprobar cuánto conoces la etapa de La Vuelta Ciclista 2026.
+                En la parte superior encontrarás el menú de navegación, que te lleva al resto de secciones del sitio. 
+                El formulario tiene diez preguntas sobre la etapa: su número, la fecha en que se disputó, las ciudades 
+                de salida y llegada (que eliges de una lista desplegable), el tipo de etapa (una única opción), los hitos
+                presentes (puedes marcar varios), la dificultad (con un deslizador del 1 al 10), la longitud y el desnivel 
+                (valores numéricos) y una breve descripción en texto libre. Al final debes escribir tu nombre, que es 
+                obligatorio, y pulsar el botón “Enviar formulario”. Las preguntas de selección de ciudad y tipo de etapa 
+                son obligatorias, así que no podrás enviar el formulario sin responderlas. Al darle a confirmar, se mostrará
+                la puntuación obtenida."</p>
+        </section>
+
+        <section>
+            <h3>Ayuda</h3>
+            <p>Información sobre cómo navegar por la página principal de La Vuelta 2026.</p>
+        </section>
+            
+    </main> 
+    <footer>
+        <p>Noemí Menéndez Fernández</p>
+        <address><a href="mailto:UO307632@uniovi.es">UO307632@uniovi.es</a></address>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+<nombre>Andorra la Vella a Andorra la Vella</nombre>
+<numero>4</numero>
+<longitud unidad="km">104.8</longitud>
+<fecha>Martes, 25 de agosto</fecha>
+<tiempo_ganador>2:40:35</tiempo_ganador>
+<velocidad_media unidad="km/h">39,16</velocidad_media>
+<desnivel unidad="m">2953</desnivel>
+<salida>Andorra La Vella</salida>
+<meta>Andorra La Vella</meta>
+<tipo_etapa>Montaña</tipo_etapa>
+<referencias>
+        <referencia>https://www.turismeandorralavella.com/es/</referencia>
+        <referencia>https://www.andorrainfo.com/restaurantes-andorra/restaurantes-andorra-la-vella.html</referencia>
+        <referencia>https://femturisme.cat/es/pueblos/andorra-la-vella</referencia>
+</referencias>
+<galeria_fotografias>
+    <fotografia>ciclista.jpg</fotografia>
+    <fotografia>ciclista2.jpg</fotografia>
+    <fotografia>ciclista3.jpg</fotografia>
+</galeria_fotografias>
+<galeria_videos>
+    <video>video1</video>
+    <video>video2</video>
+     <video>vide3</video>
+</galeria_videos>
+<galeria_sonidos>
+    <sonido>sonido1</sonido>
+    <sonido>sonido2</sonido>
+    <sonido>sonido3</sonido>
+</galeria_sonidos>
+
+<coordenadas_salida>
+        <longitud_coord unidad="grados">1.521745</longitud_coord>
+        <latitud_coord unidad="grados">42.506150</latitud_coord>
+        <altitud unidad="metros">25</altitud>
+</coordenadas_salida>
+
+<coordenadas_meta>
+        <longitud_coord unidad="grados">1.521745</longitud_coord>
+        <latitud_coord unidad="grados">42.506150</latitud_coord>
+        <altitud unidad="metros">10</altitud>
+</coordenadas_meta>
+
+
+<hitos>
+        <puerto_montana categoria="1_categoria">
+            <longitud_coord unidad="grados">1.7169</longitud_coord>
+            <latitud_coord unidad="grados">42.5417</latitud_coord>
+            <altitud unidad="metros">2409</altitud>
+            <distancia unidad="km">22.0</distancia>
+        </puerto_montana>
+        <puerto_montana categoria="1_categoria">
+            <longitud_coord unidad="grados">1.5542</longitud_coord>
+            <latitud_coord unidad="grados">42.5478</latitud_coord>
+            <altitud unidad="metros">1803</altitud>
+            <distancia unidad="km">53.0</distancia>
+        </puerto_montana>
+        <puerto_montana categoria="1_categoria">
+            <longitud_coord unidad="grados">1.5772</longitud_coord>
+            <latitud_coord unidad="grados">42.5925</latitud_coord>
+            <altitud unidad="metros">1989</altitud>
+            <distancia unidad="km">71.0</distancia>
+        </puerto_montana>
+        <puerto_montana categoria="3_categoria">
+            <longitud_coord unidad="grados">1.5182</longitud_coord>
+            <latitud_coord unidad="grados">42.4965</latitud_coord>
+            <altitud unidad="metros">1347</altitud>
+            <distancia unidad="km">98.0</distancia>
+        </puerto_montana>
+
+        
+</hitos>
+
+<puntos_anonimos>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5350</longitud_coord>
+        <latitud_coord unidad="grados">42.5082</latitud_coord>
+        <altitud unidad="metros">1025</altitud>
+        <distancia unidad="km">0.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5815</longitud_coord>
+        <latitud_coord unidad="grados">42.5352</latitud_coord>
+        <altitud unidad="metros">1230</altitud>
+        <distancia unidad="km">3.5</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.6002</longitud_coord>
+        <latitud_coord unidad="grados">42.5676</latitud_coord>
+        <altitud unidad="metros">1530</altitud>
+        <distancia unidad="km">7.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.6480</longitud_coord>
+        <latitud_coord unidad="grados">42.5824</latitud_coord>
+        <altitud unidad="metros">1730</altitud>
+        <distancia unidad="km">12.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.6685</longitud_coord>
+        <latitud_coord unidad="grados">42.5768</latitud_coord>
+        <altitud unidad="metros">1830</altitud>
+        <distancia unidad="km">15.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.7169</longitud_coord>
+        <latitud_coord unidad="grados">42.5417</latitud_coord>
+        <altitud unidad="metros">2409</altitud>
+        <distancia unidad="km">22.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.7335</longitud_coord>
+        <latitud_coord unidad="grados">42.5448</latitud_coord>
+        <altitud unidad="metros">2080</altitud>
+        <distancia unidad="km">25.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.7150</longitud_coord>
+        <latitud_coord unidad="grados">42.5401</latitud_coord>
+        <altitud unidad="metros">2000</altitud>
+        <distancia unidad="km">27.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.6800</longitud_coord>
+        <latitud_coord unidad="grados">42.5650</latitud_coord>
+        <altitud unidad="metros">1750</altitud>
+        <distancia unidad="km">33.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.6002</longitud_coord>
+        <latitud_coord unidad="grados">42.5676</latitud_coord>
+        <altitud unidad="metros">1530</altitud>
+        <distancia unidad="km">40.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5815</longitud_coord>
+        <latitud_coord unidad="grados">42.5352</latitud_coord>
+        <altitud unidad="metros">1230</altitud>
+        <distancia unidad="km">45.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5550</longitud_coord>
+        <latitud_coord unidad="grados">42.5250</latitud_coord>
+        <altitud unidad="metros">1120</altitud>
+        <distancia unidad="km">48.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5420</longitud_coord>
+        <latitud_coord unidad="grados">42.5310</latitud_coord>
+        <altitud unidad="metros">1249</altitud>
+        <distancia unidad="km">50.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5542</longitud_coord>
+        <latitud_coord unidad="grados">42.5478</latitud_coord>
+        <altitud unidad="metros">1803</altitud>
+        <distancia unidad="km">53.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5180</longitud_coord>
+        <latitud_coord unidad="grados">42.5460</latitud_coord>
+        <altitud unidad="metros">1320</altitud>
+        <distancia unidad="km">58.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5330</longitud_coord>
+        <latitud_coord unidad="grados">42.5560</latitud_coord>
+        <altitud unidad="metros">1295</altitud>
+        <distancia unidad="km">60.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5380</longitud_coord>
+        <latitud_coord unidad="grados">42.5600</latitud_coord>
+        <altitud unidad="metros">1294</altitud>
+        <distancia unidad="km">61.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5600</longitud_coord>
+        <latitud_coord unidad="grados">42.5800</latitud_coord>
+        <altitud unidad="metros">1600</altitud>
+        <distancia unidad="km">66.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5772</longitud_coord>
+        <latitud_coord unidad="grados">42.5925</latitud_coord>
+        <altitud unidad="metros">1989</altitud>
+        <distancia unidad="km">71.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5950</longitud_coord>
+        <latitud_coord unidad="grados">42.5800</latitud_coord>
+        <altitud unidad="metros">1700</altitud>
+        <distancia unidad="km">75.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.6002</longitud_coord>
+        <latitud_coord unidad="grados">42.5676</latitud_coord>
+        <altitud unidad="metros">1530</altitud>
+        <distancia unidad="km">80.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5815</longitud_coord>
+        <latitud_coord unidad="grados">42.5352</latitud_coord>
+        <altitud unidad="metros">1230</altitud>
+        <distancia unidad="km">85.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5390</longitud_coord>
+        <latitud_coord unidad="grados">42.5110</latitud_coord>
+        <altitud unidad="metros">1050</altitud>
+        <distancia unidad="km">92.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5400</longitud_coord>
+        <latitud_coord unidad="grados">42.5050</latitud_coord>
+        <altitud unidad="metros">1116</altitud>
+        <distancia unidad="km">94.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5280</longitud_coord>
+        <latitud_coord unidad="grados">42.5010</latitud_coord>
+        <altitud unidad="metros">1200</altitud>
+        <distancia unidad="km">96.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5182</longitud_coord>
+        <latitud_coord unidad="grados">42.4965</latitud_coord>
+        <altitud unidad="metros">1347</altitud>
+        <distancia unidad="km">98.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5250</longitud_coord>
+        <latitud_coord unidad="grados">42.5000</latitud_coord>
+        <altitud unidad="metros">1200</altitud>
+        <distancia unidad="km">100.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5300</longitud_coord>
+        <latitud_coord unidad="grados">42.5040</latitud_coord>
+        <altitud unidad="metros">1060</altitud>
+        <distancia unidad="km">102.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5330</longitud_coord>
+        <latitud_coord unidad="grados">42.5065</latitud_coord>
+        <altitud unidad="metros">1035</altitud>
+        <distancia unidad="km">104.0</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+        <longitud_coord unidad="grados">1.5350</longitud_coord>
+        <latitud_coord unidad="grados">42.5082</latitud_coord>
+        <altitud unidad="metros">1025</altitud>
+        <distancia unidad="km">104.8</distancia>
+    </punto_anonimo>
+
+</puntos_anonimos>
+
+<clasificacion_etapa>
+    <corredor_etapa>
+        <posicion>1</posicion>
+        <nombre_corredor>Marc Soler</nombre_corredor>
+        <equipo>UAE Team</equipo>
+    </corredor_etapa>
+    <corredor_etapa>
+        <posicion>2</posicion>
+        <nombre_corredor>Enric Mas</nombre_corredor>
+        <equipo>Movistar Team</equipo>
+        <diferencia>+00:12</diferencia>
+    </corredor_etapa>
+    <corredor_etapa>
+        <posicion>3</posicion>
+        <nombre_corredor>Juan Ayuso</nombre_corredor>
+        <equipo>UAE Team</equipo>
+        <diferencia>+00:25</diferencia>
+    </corredor_etapa>
+</clasificacion_etapa>
+
+<clasificacion_general>
+    <corredor_general>
+        <posicion>1</posicion>
+        <nombre_corredor>Tadej Pogačar</nombre_corredor>
+        <equipo>UAE Team</equipo>
+    </corredor_general>
+    <corredor_general>
+        <posicion>2</posicion>
+        <nombre_corredor>Jarno Widar</nombre_corredor>
+        <equipo>Bélgica / Lotto-Intermarché</equipo>
+        <diferencia>+02:39</diferencia>
+    </corredor_general>
+    <corredor_general>
+        <posicion>3</posicion>
+        <nombre_corredor>Felix Gall</nombre_corredor>
+        <equipo>Decathlon CMA CGM Team</equipo>
+        <diferencia>+02:39</diferencia>
+    </corredor_general>
+</clasificacion_general>
+
+<clasificacion_equipos>
+    <equipo_posicion>
+        <posicion>1</posicion>
+        <nombre_equipo>UAE Team</nombre_equipo>
+    </equipo_posicion>
+    <equipo_posicion>
+        <posicion>2</posicion>
+        <nombre_equipo>Decathlon-CMA CGM Team</nombre_equipo>
+        <diferencia>+06:20</diferencia>
+    </equipo_posicion>
+    <equipo_posicion>
+        <posicion>3</posicion>
+        <nombre_equipo>Team Visma</nombre_equipo>
+        <diferencia>+10:26</diferencia>
+    </equipo_posicion>
+</clasificacion_equipos>
+</etapa>

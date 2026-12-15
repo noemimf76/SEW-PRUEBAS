@@ -1,0 +1,109 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Noemí Menéndez Fernández */
+/*  Correo electrónico (uniovi): UO307632 */
+/*  Grupo de laboratorio: l2 */
+/* ***************************************/
+
+
+
+/* GAMA CROMÁTICA
+   Color negro: #000000
+     - Contraste de 21:1 con color blanco 
+     - Contraste de 14.83:1 con color secundario 
+   Color blanco: #FFFFFF
+     - Contraste de 21:1 con color negro 
+     - Contraste de 13.06:1 con color principal 
+   Color principal: #342A55
+     - Contraste de 13.06:1 con color blanco
+     - Contraste de 9.22:1 con color secundario 
+   Color secundario: #ACE6BF
+     - Contraste de 14.83:1 con color negro 
+     - Contraste de 9.22:1 con color principal 
+    */
+
+/*Especificidad 010*/
+:root {
+  --color-negro: #000000;
+  --color-blanco: #FFFFFF;
+  --color-principal: #342A55;
+  --color-secundario: #ACE6BF;
+}
+
+/* Especificidad: 001 */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-blanco);
+  color: var(--color-negro);
+}
+
+/* Especificidad: 001, 001 */
+header, footer {
+  background-color: var(--color-principal);
+  color: var(--color-secundario);
+}
+
+/* Especificidad: 002, 002 */
+header a, footer a {
+  color: var(--color-secundario); /* ADVERTENCIA: color de fondo heredado de header y footer --color-principal */
+  text-decoration: none;
+
+}
+
+
+/*Especificidad: 013*/
+header nav a[aria-current="page"] {
+  background-color: var(--color-secundario); 
+  color: var(--color-principal);                 
+}
+
+/*Especificidad: 013*/
+header ~ nav[aria-label="migas"] ol {
+  list-style: none;      
+  font-size: 0.9em;       
+  padding-left: 0;       
+  margin: 0.5rem 0;       
+}
+
+/*Especificidad 002*/
+header > button {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+    border: none;
+    padding: 15px;
+}
+
+/*Especificidad: 014*/
+header ~ nav[aria-label="migas"] ol > li {
+  display: inline;        
+}
+
+/*Especificidad: 014*/
+header ~ nav[aria-label="migas"] ol > li:last-child {
+  font-weight: bold;      
+}
+
+/*Especificidad: 003*/
+section:has(picture) ul li:first-child {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/*Especificidad: 023*/
+section:has(picture) ul li:nth-child(3) {
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+/*Especificidad: 023*/
+section:has(picture) ul li:last-child {
+    font-weight: bold;
+}
+/*Especificidad 011*/
+input[type="search"] {
+  border: none;
+}

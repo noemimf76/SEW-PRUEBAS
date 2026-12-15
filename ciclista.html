@@ -1,0 +1,154 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Noemí Menénez Fernández" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon_vuelta.ico"/>
+
+    <script src="js/menu.js" defer></script>
+    
+    <script src="js/buscador.js" defer></script>
+    
+</head>
+
+<body>
+   <!-- contenido de ciclista.html  -->
+   <header>
+        <h1><a href="index.html" title="Página principal de La Vuelta 2026">La vuelta 2026</a></h1>
+        
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre los ciclistas participantes" aria-current="page">Ciclista</a>
+            <a href="equipo.html" title="Detalles de los equipos de la competición">Equipo</a>
+            <a href="etapa.html" title="Recorridos, perfiles y detalles de cada etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión del tiempo para las etapas">Meteorología</a>
+            <a href="clasificaciones.php" title="Tiempos, líderes y clasificaciones generales">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos y porras relacionados con la carrera">Juegos</a>
+            <a href="ayuda.html" title="Preguntas frecuentes y soporte técnico">Ayuda</a>
+
+        </nav>
+    </header> 
+    <!--Herramientas-->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16"/>
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…"/>
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16"/> 
+            Admin
+        </a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a></li>
+            <li>>></li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Chris Hamilton</h2>
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Chris Hamilton</li>
+                <li>18/05/1995</li>
+                <li>Australia</li>
+                <li>TEAM PICNIC POSTNL/NED</li>
+                <li>Dorsal 211</li>
+            </ul>
+            <picture>
+                <source media="(max-width: 768px)"
+                    srcset="multimedia/ciclista-movil.png"
+                    width ="150"
+                    height="227"/>
+                <source media="(max-width: 1024px)"
+                    srcset="multimedia/ciclista-tablet.png"
+                    width ="200"
+                    height="303"/>
+                <img src="multimedia/ciclista.png" alt="Fotografía del ciclista Chris Hamilton con el maillot su equipo, TEAM PICNIC POSTNL/NED" width="300" height="455"/>
+            </picture>
+            
+        </section>
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>Team Picnic PostNL</li>
+                <li>Team dsm-firmenich PostNL</li>
+                <li>Team DSM</li>
+                <li>Team Sunweb</li>
+                <li>Avanti IsoWhey Sport</li>
+            </ol>
+        </section>
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th id="th-nombre" scope="col">Nombre del Dato</th>
+                        <th id="th-resultado" scope="col">Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th id="row-1" scope="row">Carreras en las que ha participado</th>
+                        <td headers="th-resultado row-1">6</td>
+                    </tr>
+                    <tr>
+                        <th id="row-2" scope="row">Victorias de etapa</th>
+                        <td headers="th-resultado row-2">0</td>
+                    </tr>
+                    <tr>
+                        <th id="row-3" scope="row">Clasificación General (Vuelta)</th>
+                        <td headers="th-resultado row-3">Abandono</td>
+                    </tr>
+                    <tr>
+                        <th id="row-4" scope="row">Podios conseguidos en etapas</th>
+                        <td headers="th-resultado row-4">0</td>
+                    </tr>
+                    <tr>
+                        <th id="row-5" scope="row">Maillots especiales destacados</th>
+                        <td headers="th-resultado row-5">0</td>
+                    </tr>
+                    <tr>
+                        <th id="row-6" scope="row">Competiciones de un día (Clásicas)</th>
+                        <td headers="th-resultado row-6">6</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+        <h3>Multimedia</h3> 
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/TPP/team-picnic-postnl">Picnic POSTNL</a> en la Vuelta Ciclista a España 2026. </p>
+            <video controls poster="multimedia/poster_equipo.png">
+                <source src= "multimedia/presentacion_equipo.mp4" type= "video/mp4" />
+                <source src= "multimedia/presentacion_equipo.webm" type="video/webm" />
+                Su navegador no soporta el elemento video
+            </video>
+            <audio controls>
+                <source src= "multimedia/audio_equipo.mp3" type="audio/mpeg" />
+                <source src= "multimedia/audio_equipo.wav" type="audio/wav" />
+                Su navegador no soporta el elemento audio
+            </audio>
+        </section>
+    </main>
+    <footer>
+        <p>Noemí Menéndez Fernández</p>
+        <address><a href="mailto:UO307632@uniovi.es">UO307632@uniovi.es</a></address>
+    </footer>
+</body>
+</html>

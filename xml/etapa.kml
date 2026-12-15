@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+    <name>Andorra la Vella a Andorra la Vella</name>
+    <Style id="rojo">
+        <IconStyle>
+            <color>ff0000ff</color>
+            <scale>1.1</scale>
+            <Icon>
+                <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+            </Icon>
+        </IconStyle>
+    </Style>
+    <Style id="verde">
+        <IconStyle>
+            <color>ff00ff00</color>
+            <scale>1.1</scale>
+            <Icon>
+                <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+            </Icon>
+        </IconStyle>
+    </Style>
+    <Style id="azul">
+        <IconStyle>
+            <color>ffff0000</color>
+            <scale>1.1</scale>
+            <Icon>
+                <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+            </Icon>
+        </IconStyle>
+    </Style>
+    <Style id="amarillo">
+        <IconStyle>
+            <color>ff00ffff</color>
+            <scale>1.1</scale>
+            <Icon>
+                <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+            </Icon>
+        </IconStyle>
+    </Style>
+    <Placemark>
+        <name>Salida</name>
+        <description>Salida de la etapa</description>
+        <styleUrl>#rojo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.521745,42.506150,1025</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <name>Meta</name>
+        <description>Meta de la etapa</description>
+        <styleUrl>#rojo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.521745,42.506150,1025</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <name>Port de Envalira</name>
+        <description>Puerto de montaña, 1 categoria</description>
+        <styleUrl>#verde</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.7169,42.5417,2409</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <name>Collada de Beixails</name>
+        <description>Puerto de montaña, 1 categoria</description>
+        <styleUrl>#verde</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5482,42.5275,1803</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <name>Coll d'Ordino</name>
+        <description>Puerto de montaña, 1 categoria</description>
+        <styleUrl>#verde</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5630,42.5519,1989</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <name>Alto de la Comella</name>
+        <description>Puerto de montaña, 3 categoria</description>
+        <styleUrl>#verde</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5250,42.5000,1347</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <name>Ordino</name>
+        <description>Sprint intermedio</description>
+        <styleUrl>#azul</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5326,42.5557,1274</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5538,42.5169,1215</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5828,42.5361,1215</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5972,42.5657,1530</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.6503,42.5789,1690</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.6951,42.5516,1830</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.7344,42.5438,2091</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.6951,42.5516,1830</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.6503,42.5789,1717</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5972,42.5657,1530</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5828,42.5361,1335</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5272,42.5382,1240</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5931,42.5723,1690</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5965,42.5659,1530</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5828,42.5361,1335</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5538,42.5169,1215</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5520,42.5040,1200</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <description>Punto del recorrido</description>
+        <styleUrl>#amarillo</styleUrl>
+        <Point>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>1.5130,42.4970,1100</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <name>Recorrido</name>
+        <Style>
+            <LineStyle>
+                <color>ff0000ff</color>
+                <width>5</width>
+            </LineStyle>
+        </Style>
+        <LineString>
+            <extrude>0</extrude>
+            <tessellate>1</tessellate>
+            <altitudeMode>clampToGround</altitudeMode>
+            <coordinates>
+                1.521745,42.506150,1025
+                1.5538,42.5169,1215
+                1.5828,42.5361,1215
+                1.5972,42.5657,1530
+                1.6503,42.5789,1690
+                1.6951,42.5516,1830
+                1.7169,42.5417,2409
+                1.7344,42.5438,2091
+                1.6951,42.5516,1830
+                1.6503,42.5789,1717
+                1.5972,42.5657,1530
+                1.5828,42.5361,1335
+                1.5482,42.5275,1803
+                1.5272,42.5382,1240
+                1.5326,42.5557,1274
+                1.5630,42.5519,1989
+                1.5931,42.5723,1690
+                1.5965,42.5659,1530
+                1.5828,42.5361,1335
+                1.5538,42.5169,1215
+                1.5520,42.5040,1200
+                1.5250,42.5000,1347
+                1.5130,42.4970,1100
+                1.521745,42.506150,1025
+            </coordinates>
+        </LineString>
+    </Placemark>
+</Document>
+</kml>
